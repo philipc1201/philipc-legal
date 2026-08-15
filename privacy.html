@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PhilipC Finance Sync</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 6rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 { font-size: 1.05rem; margin: 2.25rem 0 .5rem; }
+  .meta { color: #666; font-size: .9rem; margin: 0 0 2.5rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .3rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
+  th { background: #fafafa; font-weight: 600; }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid #e5e5e5; color: #666; font-size: .9rem; }
+  a { color: #0a58ca; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">PhilipC Finance Sync · Last updated 10 August 2026</p>
+
+<p>This policy explains how <strong>PHILIP.C</strong> ("we", "us"), 2/F, West Wing, 822 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, Hong Kong, handles data in the PhilipC Finance Sync application (the "Application"). The Application is a private financial reporting tool supplied to named business customers; it is not a consumer product and is not offered to the general public.</p>
+
+<h2>1. What data the Application handles</h2>
+<table>
+  <tr><th>Category</th><th>Examples</th><th>Source</th></tr>
+  <tr>
+    <td>Accounting data</td>
+    <td>Profit-and-loss accounts and totals, class and customer breakdowns, product sales lines, transaction dates, currencies</td>
+    <td>The customer's QuickBooks Online companies (via the Intuit API) and spreadsheets the customer uploads</td>
+  </tr>
+  <tr>
+    <td>Connection data</td>
+    <td>QuickBooks company (realm) identifiers, OAuth access and refresh tokens, synchronisation timestamps and error logs</td>
+    <td>Generated when the customer authorises the Application</td>
+  </tr>
+  <tr>
+    <td>Application account data</td>
+    <td>Administrator username, hashed password, session records, report recipient email addresses</td>
+    <td>Configured by the customer</td>
+  </tr>
+</table>
+<p>The Application is not designed to collect personal data beyond business contact details and the names that appear as customer or vendor records inside the customer's own accounting file. It does not process payment card data, and it does not collect data from members of the public.</p>
+
+<h2>2. Why we handle it</h2>
+<p>Solely to operate the Application for the customer: to retrieve and consolidate the customer's own accounting reports, present them in the dashboard, send the scheduled reports and failure alerts the customer has configured, and diagnose faults. We do not sell data, do not share it for advertising, and do not use customer accounting data to train machine-learning models.</p>
+
+<h2>3. Where data is stored</h2>
+<p>Data is held in a database and file store on the hosting account used for the customer's deployment (currently Railway). Each customer deployment is separate; customers' data is not pooled. Access tokens are stored with encryption at rest. We access the deployment only as needed to deliver, support, or repair the Application.</p>
+
+<h2>4. Third parties</h2>
+<ul>
+  <li><strong>Intuit (QuickBooks Online)</strong> — source of the accounting reports, accessed under the authorisation the customer grants. Intuit's own privacy statement applies to its services.</li>
+  <li><strong>Hosting provider</strong> — stores the deployment and its data.</li>
+  <li><strong>Email delivery provider</strong> — used, where enabled, to send scheduled reports and synchronisation failure alerts to the recipients the customer configures.</li>
+  <li><strong>AI provider</strong> — where the customer enables the assistant feature, the aggregated figures shown in the current dashboard view, plus the question typed by the user, are sent to the AI provider to generate an answer. Only aggregated figures for the current view are sent; the underlying transaction records are not. The customer may leave this feature disabled.</li>
+</ul>
+<p>We do not transfer customer data to any other party except where required by law.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>Accounting data and uploaded files are retained for as long as the customer's deployment operates, because the dashboard's historical comparisons depend on them. The customer may ask us to delete any or all of the data, and may revoke the Application's access to its QuickBooks companies at any time from the QuickBooks apps page. On request we will delete the deployment's data and confirm when this is done.</p>
+
+<h2>6. Security</h2>
+<p>Access to the Application requires a password and an authenticated session, and is served over HTTPS. Access tokens are encrypted at rest. Administrative access to the hosting account is limited to the people the customer authorises. No system is completely secure; we ask customers to keep their credentials confidential and to tell us promptly of any suspected compromise.</p>
+
+<h2>7. Your rights</h2>
+<p>Customers may request access to, correction of, or deletion of the data the Application holds for them, and may ask how it is being used. In Hong Kong, data access and correction rights under the Personal Data (Privacy) Ordinance apply to personal data. Contact us using the details below.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes materially, we will update the date at the top of this page and notify current customers.</p>
+
+<h2>9. Contact</h2>
+<p>Privacy enquiries and data requests: <a href="mailto:philip@thephilipc.com">philip@thephilipc.com</a></p>
+
+<footer>
+  PHILIP.C · 2/F, West Wing, 822 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, Hong Kong<br>
+  See also our <a href="./eula.html">End User Licence Agreement</a>.
+</footer>
+
+</body>
+</html>
